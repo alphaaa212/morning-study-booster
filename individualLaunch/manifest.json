@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Morning Launchpad",
+  "version": "1.0",
+  "description": "朝の初動と勉強習慣を身に付ける、勉強タイマー",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "alarms"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  }
+}

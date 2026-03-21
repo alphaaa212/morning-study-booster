@@ -1,0 +1,15 @@
+body {
+  width: 200px;
+  padding: 10px;
+  font-family: sans-serif;
+}
+.status {
+  font-weight: bold;
+  color: #2c3e50;
+}
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 5px;
+  cursor: pointer;
+}

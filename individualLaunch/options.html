@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Morning Launchpad 設定</title>
+    <style>
+      body {
+        padding: 20px;
+        font-family: sans-serif;
+        line-height: 1.6;
+      }
+      input {
+        width: 300px;
+        padding: 5px;
+      }
+      button {
+        padding: 5px 15px;
+        cursor: pointer;
+      }
+      .hint {
+        font-size: 0.8em;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>ブロック設定</h2>
+    <p>ブロックしたいドメインを入力してください（例: youtube.com）</p>
+    <input type="text" id="urlInput" placeholder="youtube.com" />
+    <button id="saveBtn">保存</button>
+    <div id="status"></div>
+    <p class="hint">※現在は1ドメインのみ対応（順次アップデート予定）</p>
+    <script src="options.js"></script>
+  </body>
+</html>
